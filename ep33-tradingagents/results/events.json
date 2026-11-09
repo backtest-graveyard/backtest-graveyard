@@ -1,0 +1,2992 @@
+{
+ "AAPL|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-07-31": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-08-28": {
+  "earnings": false,
+  "headlines": 47,
+  "event": true
+ },
+ "AAPL|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-10-02": {
+  "earnings": false,
+  "headlines": 46,
+  "event": true
+ },
+ "AAPL|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AAPL|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "ABBV|2026-07-10": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "ABBV|2026-07-17": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "ABBV|2026-07-24": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "ABBV|2026-07-31": {
+  "earnings": true,
+  "headlines": 13,
+  "event": true
+ },
+ "ABBV|2026-08-07": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "ABBV|2026-08-14": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "ABBV|2026-08-21": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "ABBV|2026-08-28": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "ABBV|2026-09-04": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "ABBV|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "ABBV|2026-09-18": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "ABBV|2026-09-25": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "ABBV|2026-10-02": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "ABBV|2026-10-09": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "ABBV|2026-10-16": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "AMD|2026-07-10": {
+  "earnings": false,
+  "headlines": 30,
+  "event": true
+ },
+ "AMD|2026-07-17": {
+  "earnings": false,
+  "headlines": 36,
+  "event": true
+ },
+ "AMD|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMD|2026-07-31": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMD|2026-08-07": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "AMD|2026-08-14": {
+  "earnings": false,
+  "headlines": 30,
+  "event": true
+ },
+ "AMD|2026-08-21": {
+  "earnings": false,
+  "headlines": 32,
+  "event": true
+ },
+ "AMD|2026-08-28": {
+  "earnings": false,
+  "headlines": 27,
+  "event": true
+ },
+ "AMD|2026-09-04": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "AMD|2026-09-11": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "AMD|2026-09-18": {
+  "earnings": false,
+  "headlines": 36,
+  "event": true
+ },
+ "AMD|2026-09-25": {
+  "earnings": false,
+  "headlines": 33,
+  "event": true
+ },
+ "AMD|2026-10-02": {
+  "earnings": false,
+  "headlines": 34,
+  "event": true
+ },
+ "AMD|2026-10-09": {
+  "earnings": false,
+  "headlines": 42,
+  "event": true
+ },
+ "AMD|2026-10-16": {
+  "earnings": false,
+  "headlines": 28,
+  "event": true
+ },
+ "AMZN|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-07-31": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-08-28": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AMZN|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "AVGO|2026-07-10": {
+  "earnings": false,
+  "headlines": 26,
+  "event": true
+ },
+ "AVGO|2026-07-17": {
+  "earnings": false,
+  "headlines": 21,
+  "event": true
+ },
+ "AVGO|2026-07-24": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "AVGO|2026-07-31": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "AVGO|2026-08-07": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "AVGO|2026-08-14": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "AVGO|2026-08-21": {
+  "earnings": false,
+  "headlines": 32,
+  "event": true
+ },
+ "AVGO|2026-08-28": {
+  "earnings": false,
+  "headlines": 26,
+  "event": true
+ },
+ "AVGO|2026-09-04": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "AVGO|2026-09-11": {
+  "earnings": false,
+  "headlines": 29,
+  "event": true
+ },
+ "AVGO|2026-09-18": {
+  "earnings": false,
+  "headlines": 29,
+  "event": true
+ },
+ "AVGO|2026-09-25": {
+  "earnings": false,
+  "headlines": 24,
+  "event": true
+ },
+ "AVGO|2026-10-02": {
+  "earnings": false,
+  "headlines": 22,
+  "event": true
+ },
+ "AVGO|2026-10-09": {
+  "earnings": false,
+  "headlines": 35,
+  "event": true
+ },
+ "AVGO|2026-10-16": {
+  "earnings": false,
+  "headlines": 40,
+  "event": true
+ },
+ "BA|2026-07-10": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "BA|2026-07-17": {
+  "earnings": false,
+  "headlines": 25,
+  "event": true
+ },
+ "BA|2026-07-24": {
+  "earnings": false,
+  "headlines": 38,
+  "event": true
+ },
+ "BA|2026-07-31": {
+  "earnings": true,
+  "headlines": 28,
+  "event": true
+ },
+ "BA|2026-08-07": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "BA|2026-08-14": {
+  "earnings": false,
+  "headlines": 24,
+  "event": true
+ },
+ "BA|2026-08-21": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "BA|2026-08-28": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "BA|2026-09-04": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "BA|2026-09-11": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "BA|2026-09-18": {
+  "earnings": false,
+  "headlines": 28,
+  "event": true
+ },
+ "BA|2026-09-25": {
+  "earnings": false,
+  "headlines": 22,
+  "event": true
+ },
+ "BA|2026-10-02": {
+  "earnings": false,
+  "headlines": 37,
+  "event": true
+ },
+ "BA|2026-10-09": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "BA|2026-10-16": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "BAC|2026-07-10": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "BAC|2026-07-17": {
+  "earnings": true,
+  "headlines": 32,
+  "event": true
+ },
+ "BAC|2026-07-24": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "BAC|2026-07-31": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "BAC|2026-08-07": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "BAC|2026-08-14": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "BAC|2026-08-21": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "BAC|2026-08-28": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "BAC|2026-09-04": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "BAC|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "BAC|2026-09-18": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "BAC|2026-09-25": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "BAC|2026-10-02": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "BAC|2026-10-09": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "BAC|2026-10-16": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "CAT|2026-07-10": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "CAT|2026-07-17": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "CAT|2026-07-24": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "CAT|2026-07-31": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "CAT|2026-08-07": {
+  "earnings": true,
+  "headlines": 26,
+  "event": true
+ },
+ "CAT|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "CAT|2026-08-21": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "CAT|2026-08-28": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "CAT|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "CAT|2026-09-11": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "CAT|2026-09-18": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "CAT|2026-09-25": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "CAT|2026-10-02": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "CAT|2026-10-09": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "CAT|2026-10-16": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "COP|2026-07-10": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COP|2026-07-17": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COP|2026-07-24": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "COP|2026-07-31": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "COP|2026-08-07": {
+  "earnings": true,
+  "headlines": 10,
+  "event": true
+ },
+ "COP|2026-08-14": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "COP|2026-08-21": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COP|2026-08-28": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "COP|2026-09-04": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "COP|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "COP|2026-09-18": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "COP|2026-09-25": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COP|2026-10-02": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "COP|2026-10-09": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "COP|2026-10-16": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "COST|2026-07-10": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "COST|2026-07-17": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "COST|2026-07-24": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "COST|2026-07-31": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "COST|2026-08-07": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "COST|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "COST|2026-08-21": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COST|2026-08-28": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "COST|2026-09-04": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "COST|2026-09-11": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "COST|2026-09-18": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "COST|2026-09-25": {
+  "earnings": true,
+  "headlines": 40,
+  "event": true
+ },
+ "COST|2026-10-02": {
+  "earnings": false,
+  "headlines": 23,
+  "event": true
+ },
+ "COST|2026-10-09": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "CVX|2026-07-10": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "CVX|2026-07-17": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "CVX|2026-07-24": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "CVX|2026-07-31": {
+  "earnings": true,
+  "headlines": 15,
+  "event": true
+ },
+ "CVX|2026-08-07": {
+  "earnings": false,
+  "headlines": 21,
+  "event": true
+ },
+ "CVX|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "CVX|2026-08-21": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "CVX|2026-08-28": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "CVX|2026-09-04": {
+  "earnings": false,
+  "headlines": 25,
+  "event": true
+ },
+ "CVX|2026-09-11": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "CVX|2026-09-18": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "CVX|2026-09-25": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "CVX|2026-10-02": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "CVX|2026-10-09": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "CVX|2026-10-16": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "DIS|2026-07-10": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "DIS|2026-07-17": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "DIS|2026-07-24": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "DIS|2026-07-31": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "DIS|2026-08-07": {
+  "earnings": true,
+  "headlines": 36,
+  "event": true
+ },
+ "DIS|2026-08-14": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "DIS|2026-08-21": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "DIS|2026-08-28": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "DIS|2026-09-04": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "DIS|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "DIS|2026-09-18": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "DIS|2026-09-25": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "DIS|2026-10-02": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "DIS|2026-10-09": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "DIS|2026-10-16": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "GE|2026-07-10": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "GE|2026-07-17": {
+  "earnings": true,
+  "headlines": 26,
+  "event": true
+ },
+ "GE|2026-07-24": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "GE|2026-07-31": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "GE|2026-08-07": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "GE|2026-08-14": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "GE|2026-08-21": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "GE|2026-08-28": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "GE|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "GE|2026-09-11": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "GE|2026-09-18": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "GE|2026-09-25": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "GE|2026-10-02": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "GE|2026-10-09": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "GE|2026-10-16": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "GOOGL|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-07-24": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-07-31": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-08-28": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GOOGL|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "GS|2026-07-10": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "GS|2026-07-17": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "GS|2026-07-24": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "GS|2026-07-31": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "GS|2026-08-07": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "GS|2026-08-14": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "GS|2026-08-21": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "GS|2026-08-28": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "GS|2026-09-04": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "GS|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "GS|2026-09-18": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "GS|2026-09-25": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "GS|2026-10-02": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "GS|2026-10-09": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "GS|2026-10-16": {
+  "earnings": true,
+  "headlines": 48,
+  "event": true
+ },
+ "HD|2026-07-10": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "HD|2026-07-17": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HD|2026-07-24": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HD|2026-07-31": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "HD|2026-08-07": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "HD|2026-08-14": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "HD|2026-08-21": {
+  "earnings": true,
+  "headlines": 43,
+  "event": true
+ },
+ "HD|2026-08-28": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "HD|2026-09-04": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "HD|2026-09-11": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "HD|2026-09-18": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HD|2026-09-25": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "HD|2026-10-02": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "HD|2026-10-09": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "HON|2026-07-10": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "HON|2026-07-17": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "HON|2026-07-24": {
+  "earnings": true,
+  "headlines": 20,
+  "event": true
+ },
+ "HON|2026-07-31": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "HON|2026-08-07": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "HON|2026-08-14": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HON|2026-08-21": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "HON|2026-08-28": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "HON|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HON|2026-09-11": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "HON|2026-09-18": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "HON|2026-09-25": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "HON|2026-10-02": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "HON|2026-10-09": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "HON|2026-10-16": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "JNJ|2026-07-10": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "JNJ|2026-07-17": {
+  "earnings": true,
+  "headlines": 26,
+  "event": true
+ },
+ "JNJ|2026-07-24": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "JNJ|2026-07-31": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "JNJ|2026-08-07": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "JNJ|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "JNJ|2026-08-21": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "JNJ|2026-08-28": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "JNJ|2026-09-04": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "JNJ|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "JNJ|2026-09-18": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "JNJ|2026-09-25": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "JNJ|2026-10-02": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "JNJ|2026-10-09": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "JNJ|2026-10-16": {
+  "earnings": true,
+  "headlines": 30,
+  "event": true
+ },
+ "JPM|2026-07-10": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "JPM|2026-07-17": {
+  "earnings": true,
+  "headlines": 49,
+  "event": true
+ },
+ "JPM|2026-07-24": {
+  "earnings": false,
+  "headlines": 23,
+  "event": true
+ },
+ "JPM|2026-07-31": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "JPM|2026-08-07": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "JPM|2026-08-14": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "JPM|2026-08-21": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "JPM|2026-08-28": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "JPM|2026-09-04": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "JPM|2026-09-11": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "JPM|2026-09-18": {
+  "earnings": false,
+  "headlines": 25,
+  "event": true
+ },
+ "JPM|2026-09-25": {
+  "earnings": false,
+  "headlines": 22,
+  "event": true
+ },
+ "JPM|2026-10-02": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "JPM|2026-10-09": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "JPM|2026-10-16": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "KO|2026-07-10": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "KO|2026-07-17": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "KO|2026-07-24": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "KO|2026-07-31": {
+  "earnings": true,
+  "headlines": 31,
+  "event": true
+ },
+ "KO|2026-08-07": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "KO|2026-08-14": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "KO|2026-08-21": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "KO|2026-08-28": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "KO|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "KO|2026-09-11": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "KO|2026-09-18": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "KO|2026-09-25": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "KO|2026-10-02": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "KO|2026-10-09": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "KO|2026-10-16": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "LLY|2026-07-10": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "LLY|2026-07-17": {
+  "earnings": false,
+  "headlines": 27,
+  "event": true
+ },
+ "LLY|2026-07-24": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "LLY|2026-07-31": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "LLY|2026-08-07": {
+  "earnings": true,
+  "headlines": 32,
+  "event": true
+ },
+ "LLY|2026-08-14": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "LLY|2026-08-21": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "LLY|2026-08-28": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "LLY|2026-09-04": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "LLY|2026-09-11": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "LLY|2026-09-18": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "LLY|2026-09-25": {
+  "earnings": false,
+  "headlines": 22,
+  "event": true
+ },
+ "LLY|2026-10-02": {
+  "earnings": false,
+  "headlines": 29,
+  "event": true
+ },
+ "LLY|2026-10-09": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "LLY|2026-10-16": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "MA|2026-07-10": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "MA|2026-07-17": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "MA|2026-07-24": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MA|2026-07-31": {
+  "earnings": true,
+  "headlines": 17,
+  "event": true
+ },
+ "MA|2026-08-07": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "MA|2026-08-14": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "MA|2026-08-21": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MA|2026-08-28": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "MA|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "MA|2026-09-11": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "MA|2026-09-18": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "MA|2026-09-25": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MA|2026-10-02": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MA|2026-10-09": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "MA|2026-10-16": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "MCD|2026-07-10": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "MCD|2026-07-17": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MCD|2026-07-24": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "MCD|2026-07-31": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "MCD|2026-08-07": {
+  "earnings": true,
+  "headlines": 23,
+  "event": true
+ },
+ "MCD|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "MCD|2026-08-21": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "MCD|2026-08-28": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "MCD|2026-09-04": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "MCD|2026-09-11": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "MCD|2026-09-18": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "MCD|2026-09-25": {
+  "earnings": false,
+  "headlines": 28,
+  "event": true
+ },
+ "MCD|2026-10-02": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "MCD|2026-10-09": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "MCD|2026-10-16": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "META|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-07-31": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-08-28": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-09-04": {
+  "earnings": false,
+  "headlines": 35,
+  "event": true
+ },
+ "META|2026-09-11": {
+  "earnings": false,
+  "headlines": 49,
+  "event": true
+ },
+ "META|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "META|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MRK|2026-07-10": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "MRK|2026-07-17": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "MRK|2026-07-24": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "MRK|2026-07-31": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "MRK|2026-08-07": {
+  "earnings": true,
+  "headlines": 7,
+  "event": true
+ },
+ "MRK|2026-08-14": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "MRK|2026-08-21": {
+  "earnings": false,
+  "headlines": 33,
+  "event": true
+ },
+ "MRK|2026-08-28": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "MRK|2026-09-04": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "MRK|2026-09-11": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "MRK|2026-09-18": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "MRK|2026-09-25": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "MRK|2026-10-02": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "MRK|2026-10-09": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "MRK|2026-10-16": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "MSFT|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-07-31": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-08-28": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "MSFT|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NEE|2026-07-10": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "NEE|2026-07-17": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "NEE|2026-07-24": {
+  "earnings": true,
+  "headlines": 9,
+  "event": true
+ },
+ "NEE|2026-07-31": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "NEE|2026-08-07": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "NEE|2026-08-14": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "NEE|2026-08-21": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "NEE|2026-08-28": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "NEE|2026-09-04": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "NEE|2026-09-11": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "NEE|2026-09-18": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "NEE|2026-09-25": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "NEE|2026-10-02": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "NEE|2026-10-09": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "NEE|2026-10-16": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "NFLX|2026-07-10": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "NFLX|2026-07-17": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "NFLX|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NFLX|2026-07-31": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "NFLX|2026-08-07": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "NFLX|2026-08-14": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "NFLX|2026-08-21": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "NFLX|2026-08-28": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "NFLX|2026-09-04": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "NFLX|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "NFLX|2026-09-18": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "NFLX|2026-09-25": {
+  "earnings": false,
+  "headlines": 17,
+  "event": true
+ },
+ "NFLX|2026-10-02": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "NFLX|2026-10-09": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "NFLX|2026-10-16": {
+  "earnings": false,
+  "headlines": 27,
+  "event": true
+ },
+ "NKE|2026-07-10": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "NKE|2026-07-17": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "NKE|2026-07-24": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "NKE|2026-07-31": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "NKE|2026-08-07": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "NKE|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "NKE|2026-08-21": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "NKE|2026-08-28": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "NKE|2026-09-04": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "NKE|2026-09-11": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "NKE|2026-09-18": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "NKE|2026-09-25": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "NKE|2026-10-02": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "NKE|2026-10-09": {
+  "earnings": false,
+  "headlines": 40,
+  "event": true
+ },
+ "NKE|2026-10-16": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "NVDA|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-07-24": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-07-31": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-08-28": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "NVDA|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "ORCL|2026-07-10": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "ORCL|2026-07-17": {
+  "earnings": false,
+  "headlines": 26,
+  "event": true
+ },
+ "ORCL|2026-07-24": {
+  "earnings": false,
+  "headlines": 34,
+  "event": true
+ },
+ "ORCL|2026-07-31": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "ORCL|2026-08-07": {
+  "earnings": false,
+  "headlines": 22,
+  "event": true
+ },
+ "ORCL|2026-08-14": {
+  "earnings": false,
+  "headlines": 32,
+  "event": true
+ },
+ "ORCL|2026-08-21": {
+  "earnings": false,
+  "headlines": 18,
+  "event": true
+ },
+ "ORCL|2026-08-28": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "ORCL|2026-09-04": {
+  "earnings": false,
+  "headlines": 28,
+  "event": true
+ },
+ "ORCL|2026-09-11": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "ORCL|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "ORCL|2026-09-25": {
+  "earnings": false,
+  "headlines": 47,
+  "event": true
+ },
+ "ORCL|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "ORCL|2026-10-09": {
+  "earnings": false,
+  "headlines": 38,
+  "event": true
+ },
+ "ORCL|2026-10-16": {
+  "earnings": false,
+  "headlines": 31,
+  "event": true
+ },
+ "PEP|2026-07-10": {
+  "earnings": true,
+  "headlines": 27,
+  "event": true
+ },
+ "PEP|2026-07-17": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "PEP|2026-07-24": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "PEP|2026-07-31": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "PEP|2026-08-07": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "PEP|2026-08-14": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "PEP|2026-08-21": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PEP|2026-08-28": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "PEP|2026-09-04": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "PEP|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PEP|2026-09-18": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PEP|2026-09-25": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "PEP|2026-10-02": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "PEP|2026-10-09": {
+  "earnings": true,
+  "headlines": 33,
+  "event": true
+ },
+ "PEP|2026-10-16": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "PFE|2026-07-10": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "PFE|2026-07-17": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "PFE|2026-07-24": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PFE|2026-07-31": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "PFE|2026-08-07": {
+  "earnings": true,
+  "headlines": 14,
+  "event": true
+ },
+ "PFE|2026-08-14": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "PFE|2026-08-21": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "PFE|2026-08-28": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "PFE|2026-09-04": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "PFE|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PFE|2026-09-18": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PFE|2026-09-25": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PFE|2026-10-02": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "PFE|2026-10-09": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "PFE|2026-10-16": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "PG|2026-07-10": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PG|2026-07-17": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "PG|2026-07-24": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PG|2026-07-31": {
+  "earnings": true,
+  "headlines": 13,
+  "event": true
+ },
+ "PG|2026-08-07": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "PG|2026-08-14": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PG|2026-08-21": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "PG|2026-08-28": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PG|2026-09-04": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "PG|2026-09-11": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PG|2026-09-18": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PG|2026-09-25": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "PG|2026-10-02": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PG|2026-10-09": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "PG|2026-10-16": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "TSLA|2026-07-10": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-07-17": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-07-24": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-07-31": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-08-07": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-08-14": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-08-21": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-08-28": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-09-04": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-09-11": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-09-18": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-09-25": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-10-02": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-10-09": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "TSLA|2026-10-16": {
+  "earnings": false,
+  "headlines": 50,
+  "event": true
+ },
+ "UNH|2026-07-10": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "UNH|2026-07-17": {
+  "earnings": true,
+  "headlines": 43,
+  "event": true
+ },
+ "UNH|2026-07-24": {
+  "earnings": false,
+  "headlines": 23,
+  "event": true
+ },
+ "UNH|2026-07-31": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "UNH|2026-08-07": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "UNH|2026-08-14": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "UNH|2026-08-21": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "UNH|2026-08-28": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "UNH|2026-09-04": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "UNH|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "UNH|2026-09-18": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "UNH|2026-09-25": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "UNH|2026-10-02": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "UNH|2026-10-09": {
+  "earnings": false,
+  "headlines": 14,
+  "event": true
+ },
+ "UNH|2026-10-16": {
+  "earnings": true,
+  "headlines": 39,
+  "event": true
+ },
+ "UNP|2026-07-10": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "UNP|2026-07-17": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "UNP|2026-07-24": {
+  "earnings": true,
+  "headlines": 20,
+  "event": true
+ },
+ "UNP|2026-07-31": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "UNP|2026-08-07": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "UNP|2026-08-14": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "UNP|2026-08-21": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "UNP|2026-08-28": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "UNP|2026-09-04": {
+  "earnings": false,
+  "headlines": 0,
+  "event": false
+ },
+ "UNP|2026-09-11": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "UNP|2026-09-18": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "UNP|2026-09-25": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "UNP|2026-10-02": {
+  "earnings": false,
+  "headlines": 1,
+  "event": false
+ },
+ "UNP|2026-10-09": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "UNP|2026-10-16": {
+  "earnings": false,
+  "headlines": 2,
+  "event": false
+ },
+ "V|2026-07-10": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "V|2026-07-17": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "V|2026-07-24": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "V|2026-07-31": {
+  "earnings": true,
+  "headlines": 29,
+  "event": true
+ },
+ "V|2026-08-07": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "V|2026-08-14": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "V|2026-08-21": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "V|2026-08-28": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "V|2026-09-04": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "V|2026-09-11": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "V|2026-09-18": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "V|2026-09-25": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "V|2026-10-02": {
+  "earnings": false,
+  "headlines": 4,
+  "event": false
+ },
+ "V|2026-10-09": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "V|2026-10-16": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "WMT|2026-07-10": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "WMT|2026-07-17": {
+  "earnings": false,
+  "headlines": 6,
+  "event": true
+ },
+ "WMT|2026-07-24": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "WMT|2026-07-31": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "WMT|2026-08-07": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "WMT|2026-08-14": {
+  "earnings": false,
+  "headlines": 10,
+  "event": true
+ },
+ "WMT|2026-08-21": {
+  "earnings": true,
+  "headlines": 50,
+  "event": true
+ },
+ "WMT|2026-08-28": {
+  "earnings": false,
+  "headlines": 31,
+  "event": true
+ },
+ "WMT|2026-09-04": {
+  "earnings": false,
+  "headlines": 13,
+  "event": true
+ },
+ "WMT|2026-09-11": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "WMT|2026-09-18": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "WMT|2026-09-25": {
+  "earnings": false,
+  "headlines": 7,
+  "event": true
+ },
+ "WMT|2026-10-02": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "WMT|2026-10-09": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "WMT|2026-10-16": {
+  "earnings": false,
+  "headlines": 15,
+  "event": true
+ },
+ "XOM|2026-07-10": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "XOM|2026-07-17": {
+  "earnings": false,
+  "headlines": 3,
+  "event": false
+ },
+ "XOM|2026-07-24": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "XOM|2026-07-31": {
+  "earnings": true,
+  "headlines": 12,
+  "event": true
+ },
+ "XOM|2026-08-07": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ },
+ "XOM|2026-08-14": {
+  "earnings": false,
+  "headlines": 5,
+  "event": true
+ },
+ "XOM|2026-08-21": {
+  "earnings": false,
+  "headlines": 11,
+  "event": true
+ },
+ "XOM|2026-08-28": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "XOM|2026-09-04": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "XOM|2026-09-11": {
+  "earnings": false,
+  "headlines": 8,
+  "event": true
+ },
+ "XOM|2026-09-18": {
+  "earnings": false,
+  "headlines": 12,
+  "event": true
+ },
+ "XOM|2026-09-25": {
+  "earnings": false,
+  "headlines": 9,
+  "event": true
+ },
+ "XOM|2026-10-02": {
+  "earnings": false,
+  "headlines": 19,
+  "event": true
+ },
+ "XOM|2026-10-09": {
+  "earnings": false,
+  "headlines": 20,
+  "event": true
+ },
+ "XOM|2026-10-16": {
+  "earnings": false,
+  "headlines": 16,
+  "event": true
+ }
+}
