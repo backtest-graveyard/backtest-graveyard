@@ -1,0 +1,83 @@
+{
+  "_about": "Every number Ep22 puts on screen, transcribed from the two source write-ups. No re-run: the original scripts lived in a session scratchpad and are not in the repo. Sources: a private 0DTE evaluation write-up (2026-09-06) (sim + funds) and a private tail-hedge backtest write-up (2026-09-06) (hedge). Section refs in each block.",
+
+  "condor_sim": {
+    "_src": "0DTE eval section 2. SPY 2018-01 to 2026-09-04, 2,181 days, Alpaca SIP daily bars. Iron condor solved each morning for a $0.50 credit, open to close, wings 1.0% beyond shorts (paid for), costs $0.05/share/day, fully collateralized (no leverage). IV proxied as a multiple of trailing 20-day realized vol.",
+    "rows": [
+      {"label": "1.15x", "desc": "premium assumed", "strikes": "+/-1.10%", "cagr": 13.64, "sortino": 5.30, "maxdd": -4.10, "mar": 3.33},
+      {"label": "1.05x", "desc": "", "strikes": "+/-0.97%", "cagr": 8.98, "sortino": 3.07, "maxdd": -6.29, "mar": 1.43},
+      {"label": "1.00x", "desc": "no premium", "strikes": "+/-0.91%", "cagr": 6.37, "sortino": 2.05, "maxdd": -8.01, "mar": 0.80},
+      {"label": "0.95x", "desc": "adverse", "strikes": "+/-0.85%", "cagr": 3.49, "sortino": 1.05, "maxdd": -9.98, "mar": 0.35}
+    ],
+    "spy_buy_hold": {"cagr": 14.43, "sortino": 0.96, "maxdd": -34.18, "mar": 0.38},
+    "geometry_2024_on": {"strike_range": "+/-0.66% to +/-1.32%", "close_beyond_066": 25.9, "close_beyond_132": 6.1, "touch_066": 49.7, "touch_132": 13.2},
+    "worst_days_per_contract": [["2025-11-20", -628], ["2025-10-10", -627], ["2024-12-18", -559], ["2025-04-08", -477]],
+    "worst_day_erases_clean_days": "13-15"
+  },
+
+  "live_funds": {
+    "_src": "0DTE eval section 3. Total return, dividend-adjusted (Alpaca adjustment=all), pulled 2026-09-06.",
+    "rows": [
+      {"fund": "QQQY", "strategy": "0DTE put-spread selling, NDX", "since": "2023-09", "cagr": 15.7, "bench": "QQQ", "bench_cagr": 24.9, "maxdd": -19.0, "bench_maxdd": -22.8},
+      {"fund": "QDTE", "strategy": "0DTE covered call, NDX", "since": "2024-03", "cagr": 20.3, "bench": "QQQ", "bench_cagr": 21.8, "maxdd": -22.9, "bench_maxdd": -22.8},
+      {"fund": "XDTE", "strategy": "0DTE covered call, S&P", "since": "2024-03", "cagr": 16.5, "bench": "SPY", "bench_cagr": 18.9, "maxdd": -19.1, "bench_maxdd": -18.8},
+      {"fund": "PUTW", "strategy": "monthly put-write, S&P", "since": "2019-01", "cagr": 7.7, "bench": "SPY", "bench_cagr": 14.8, "maxdd": -28.4, "bench_maxdd": -33.8},
+      {"fund": "JEPI", "strategy": "covered call, S&P", "since": "2020-05", "cagr": 11.2, "bench": "SPY", "bench_cagr": 18.1, "maxdd": -13.7, "bench_maxdd": -24.5}
+    ],
+    "_accuracy_note": "The eval's prose says no fund delivered a materially better drawdown. Its own table contradicts that for JEPI (-13.7 vs -24.5) and arguably PUTW and QQQY. The script only claims (a) all five trailed their index on return and (b) the two 0DTE covered-call funds (QDTE, XDTE) took the same or a slightly worse drawdown."
+  },
+
+  "bwb_hedge": {
+    "_src": "BWB backtest. SPX 1990-01 to 2026-09 (36.7 yrs), equity leg S&P 500 total return, skew calibrated to the live SPY chain (1,349 obs, 13 expiries, 2026-09-04), 3% half-spread per leg, monthly entry.",
+    "headline_60dte_1pct": [
+      {"structure": "Unhedged S&P 500 TR", "cagr": 10.93, "maxdd": -55.25, "mar": 0.20, "sortino": 0.87},
+      {"structure": "fly 95/85/75 (1-2-1)", "cagr": 10.54, "maxdd": -55.04, "mar": 0.19, "sortino": 0.83},
+      {"structure": "BWB 95/85/80", "cagr": 10.50, "maxdd": -54.67, "mar": 0.19, "sortino": 0.83},
+      {"structure": "BWB 95/85/70", "cagr": 10.65, "maxdd": -55.00, "mar": 0.19, "sortino": 0.84},
+      {"structure": "fly 97/90/83", "cagr": 10.74, "maxdd": -54.59, "mar": 0.20, "sortino": 0.85},
+      {"structure": "BWB 90/80/75", "cagr": 10.13, "maxdd": -54.55, "mar": 0.19, "sortino": 0.80},
+      {"structure": "put spread 95/85", "cagr": 10.49, "maxdd": -54.26, "mar": 0.19, "sortino": 0.83},
+      {"structure": "plain put 0.90", "cagr": 10.04, "maxdd": -54.74, "mar": 0.18, "sortino": 0.79}
+    ],
+    "grid": {"configs": 48, "beat_baseline": 0, "dcagr_range": [-1.02, -0.05], "max_dd_relief_pts": 2.02, "total_configs_tested_approx": 90},
+    "premium_recovery_cents_per_dollar": 54,
+    "payoff_per_dollar_premium_60dte_vix20": {
+      "declines_pct": [-5, -10, -15, -20, -25, -30, -40, -50],
+      "fly 95/85/75": [0.0, 7.3, 14.7, 7.3, 0.0, 0.0, 0.0, 0.0],
+      "BWB 95/85/80": [0.0, 6.4, 12.7, 6.4, 6.4, 6.4, 6.4, 6.4],
+      "BWB 95/85/70": [0.0, 8.6, 17.2, 8.6, 0.0, -8.6, -8.6, -8.6],
+      "plain put 0.90": [0.0, 0.0, 6.0, 12.0, 18.0, 24.1, 36.1, 48.1]
+    },
+    "crises_fly_95_85_75_pct_nav": [
+      {"crisis": "dot-com", "spx": -49.1, "paid": 2.67, "got": 5.36, "net": 2.69},
+      {"crisis": "GFC", "spx": -56.8, "paid": 1.50, "got": 1.68, "net": 0.18},
+      {"crisis": "COVID", "spx": -33.9, "paid": 0.17, "got": 1.66, "net": 1.49},
+      {"crisis": "2022 bear", "spx": -25.4, "paid": 0.83, "got": 1.92, "net": 1.08},
+      {"crisis": "Q4 2018", "spx": -19.8, "paid": 0.33, "got": 1.37, "net": 1.04}
+    ],
+    "covid_single_fly": {
+      "entry": "2020-02-19", "expiry": "2020-04-17", "cost_pts": 16.80,
+      "path": [
+        {"date": "2020-02-19", "spx": 3386.1, "vs_entry": 0.0, "intrinsic": 0.00},
+        {"date": "2020-03-09", "spx": 2746.6, "vs_entry": -18.9, "intrinsic": 206.95},
+        {"date": "2020-03-16", "spx": 2386.1, "vs_entry": -29.5, "intrinsic": 0.00},
+        {"date": "2020-03-23", "spx": 2237.4, "vs_entry": -33.9, "intrinsic": 0.00},
+        {"date": "2020-04-01", "spx": 2470.5, "vs_entry": -27.0, "intrinsic": 0.00},
+        {"date": "2020-04-17", "spx": 2874.6, "vs_entry": -15.1, "intrinsic": 334.95}
+      ],
+      "multiple_at_expiry": "20x"
+    },
+    "exits": {"hold_to_expiry_cents": 54, "mechanical_range_cents": [61, 82], "best_mechanical_cents": 81.5, "perfect_foresight_cents": 172.4, "perfect_foresight_cagr": 14.15, "perfect_foresight_mar": 0.34, "share_of_perfect_needed_pct": 57, "positions": 440, "years": 36},
+    "dose_fly_95_85_75": [
+      {"budget": "none", "cagr": 10.93, "maxdd": -55.25},
+      {"budget": "1%", "cagr": 10.54, "maxdd": -55.04},
+      {"budget": "8%", "cagr": 7.69, "maxdd": -53.70}
+    ]
+  },
+
+  "missing_numbers": [
+    "No levered backtest of the condor exists in either write-up. The script says leverage is what it would take to beat the index and explains why that is dangerous, but quotes no levered CAGR or drawdown.",
+    "No equity curves (daily NAV series) for the sim or the funds, only summary tables. Charts are bar/point charts from the tables, not curves.",
+    "The video quote is taken from the eval's transcript notes ('it's been really quite profitable'), not re-checked against the video in this build."
+  ]
+}
