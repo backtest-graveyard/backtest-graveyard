@@ -51,6 +51,22 @@ def _luhn(s: str) -> bool:
     return tot % 10 == 0
 
 
+# SEC EDGAR accession numbers (filer id - year - sequence, e.g. 0001144204-15-020884) are public filing
+# citations; some pass Luhn by chance. Exempt only a card-shaped match that is exactly this form
+# (owner-approved 2026-11-27 for the Ep27 receipts, which cite the fund's own N-CSR filings).
+SEC_ACCESSION = re.compile(r"\d{10}-\d{2}-\d{6}")
+
+
+def _card_hit(line: str):
+    """Same rule as before (the first card-shaped match on the line, Luhn-gated), except that SEC
+    accession numbers are stepped over, so a card number after one is still caught."""
+    for m in re.finditer(PATTERNS[2][1], line):
+        if SEC_ACCESSION.fullmatch(m.group(0).strip(" -")):
+            continue
+        return m if _luhn(m.group(0)) else None
+    return None
+
+
 def scan():
     findings = []
     for p in sorted(ROOT.rglob("*")):
@@ -66,10 +82,8 @@ def scan():
             if any(a.search(line) for a in ALLOW):
                 continue
             for name, pat, sev in PATTERNS:
-                m = re.search(pat, line)
+                m = _card_hit(line) if name == "payment card number" else re.search(pat, line)
                 if m:
-                    if name == "payment card number" and not _luhn(m.group(0)):
-                        continue
                     findings.append((sev, p.relative_to(ROOT), i, name, m.group(0)[:60]))
     return findings
 
