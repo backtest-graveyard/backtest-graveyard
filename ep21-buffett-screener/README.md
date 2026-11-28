@@ -1,6 +1,6 @@
 # Ep21: Buffett's Rules, Tested
 
-**Video:** The Backtest Graveyard, Episode 21 (2026-12-08).
+**Video:** The Backtest Graveyard, Episode 21 (2026-11-27).
 **Verdict:** not validated, not disproven. Passes the headline bar, fails the kill-test, and the universe is survivorship-biased.
 
 This folder is findings, charts and the numbers behind them. The screener itself runs privately as an alerts-only tool (it never trades), so its code and its output are not published here.
