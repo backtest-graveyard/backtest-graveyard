@@ -23,12 +23,14 @@ Scorecard: **MAR = return ÷ worst drawdown** (the number that decides), plus **
 
 ## The result (matched for exposure)
 
-| Variant | Avg gross exposure | Return | **MAR** | Sortino | Max drawdown |
+| Variant | Avg gross exposure (before matching) | Return | **MAR** | Sortino | Max drawdown |
 |---|---|---|---|---|---|
 | Constant-risk (vol-target) | 0.35 | +51.2% | **2.05** | 1.96 | −6.2% |
 | Kelly ×0.25 (quarter) | 0.49 | +56.2% | 1.73 | **2.20** | −8.0% |
 | Kelly ×0.50 (half) | 0.54 | +50.6% | 1.52 | 2.07 | −8.3% |
 | Kelly ×1.00 (full) | 0.58 | +47.6% | 1.42 | 2.05 | −8.5% |
+
+*Clarification (2026-12-01): the exposure column is each variant's raw average exposure before matching. For the return, MAR, Sortino and drawdown columns, each variant's daily returns were scaled so its average exposure equals the constant-risk version's 0.35. The numbers are unchanged.*
 
 Full numbers in [`kelly_sizing_results.csv`](kelly_sizing_results.csv).
 
